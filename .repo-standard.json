@@ -103,7 +103,7 @@
       },
       {
         "name": "CodeRabbit",
-        "purpose": "Reviewer behind ./scripts/review."
+        "purpose": "Local review before each push."
       },
       {
         "name": "Shields.io, streak-stats.demolab.com and komarev.com",
