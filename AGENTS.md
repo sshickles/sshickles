@@ -168,5 +168,5 @@ Rendered from `.repo-standard.json`. These are facts about this repository, not 
 
 - GitHub Actions: Runs the required checks job.
 - Greptile: Reviews every PR; its approval is a required check.
-- CodeRabbit: Reviewer behind ./scripts/review.
+- CodeRabbit: Local review before each push.
 - Shields.io, streak-stats.demolab.com and komarev.com: Serve the badge, streak and view-count images embedded in README.md.
