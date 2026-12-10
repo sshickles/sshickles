@@ -21,8 +21,7 @@
     ]
   ],
   "integrations": {
-    "deploymentCheck": null,
-    "greptile": true
+    "deploymentCheck": null
   },
   "review": {
     "coderabbit": true
@@ -98,8 +97,8 @@
         "purpose": "Runs the required checks job."
       },
       {
-        "name": "Greptile",
-        "purpose": "Reviews every PR; its approval is a required check."
+        "name": "AI Review",
+        "purpose": "Claude Sonnet API review of every PR on self-hosted runners; its check and approval are required."
       },
       {
         "name": "CodeRabbit",
