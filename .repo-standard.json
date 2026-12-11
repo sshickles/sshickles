@@ -23,9 +23,7 @@
   "integrations": {
     "deploymentCheck": null
   },
-  "review": {
-    "coderabbit": true
-  },
+  "review": {},
   "development": {
     "environment": "none",
     "requiredFiles": [],
@@ -101,17 +99,12 @@
         "purpose": "Claude Sonnet API review of every PR on self-hosted runners; its check and approval are required."
       },
       {
-        "name": "CodeRabbit",
-        "purpose": "Local review before each push."
-      },
-      {
         "name": "Shields.io, streak-stats.demolab.com and komarev.com",
         "purpose": "Serve the badge, streak and view-count images embedded in README.md."
       }
     ],
     "plugins": [],
-    "productRules": [],
-    "coderabbitProfile": "ss"
+    "productRules": []
   },
   "ciChecks": [
     {
