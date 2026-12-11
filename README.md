@@ -55,7 +55,7 @@ I lead engineering for [**Prison Professors**](https://prisonprofessors.org), a 
 </tr>
 <tr>
 <td><b>DevOps</b></td>
-<td>GitHub Actions · CodeRabbit · Greptile · 1Password</td>
+<td>GitHub Actions · 1Password</td>
 </tr>
 </table>
 
